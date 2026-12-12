@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text To PPT Generator</title>
+</head>
+<body>
+
+    <h1>Text To Presentation Generator</h1>
+
+    <form method="POST">
+        <input type="text" name="topic" placeholder="Enter Topic" required>
+        <button type="submit">Generate</button>
+    </form>
+
+    <hr>
+
+    <h2>{{ topic }}</h2>
+    <h3>Generated Content</h3>
+
+<pre>{{ content }}</pre>
+
+</body>
+</html>
